@@ -27,7 +27,7 @@ Yes, and it should be relatively fast. Any assembly that can be aligned to the p
 
 `$minimap2 -k19 -w19 reference.fasta contigs.fasta`
 
-Please note that the above refers specifically to ordering and orienting. Calling structural variants, on the other hand, requires alignment to produce CIGAR strings, which takes longer with Minimap2. Still, this is relatively fast for human genome assemblies.
+Please note that the above refers specifically to ordering and orienting. Calling structural variants, on the other hand, requires alignment to produce CIGAR strings, which takes longer with Minimap2. Still, this is relatively fast, even for human genome assemblies.
 
 ### How closely related does my assembly have to be to the reference genome?
 
