@@ -17,17 +17,15 @@ RaGOO is a tool to order and orient genome assembly contigs via alignments to a 
 
 # FAQ
 
-- [Will RaGOO work with the species that I work with?](https://github.com/malonge/RaGOO/wiki#will-ragoo-work-with-the-species-that-i-work-with)
+- [Will RaGOO work with large genome assemblies?](https://github.com/malonge/RaGOO/wiki#will-ragoo-work-with-large-genome-assemblies)
 - [How closely related does my assembly have to be to the reference genome?](https://github.com/malonge/RaGOO/wiki#how-closely-related-does-my-assembly-have-to-be-to-the-reference-genome)
 - [Won't this introduce erroneous reference bias into my *de novo* assembly?](https://github.com/malonge/RaGOO/wiki#wont-this-introduce-erroneous-reference-bias-into-my-de-novo-assembly)
 
-### Will RaGOO work with the species that I work with?
+### Will RaGOO work with large genome assemblies?
 
-RaGOO will work with any assembly that can be aligned to the provided reference with Minimap2 in a reasonable amount of time (i.e. no problem for human genomes). To be more specific, you can run the following command separately to see if RaGOO will run to completion:
+Yes, and it should be relatively fast. Any assembly that can be aligned to the provided reference with Minimap2 in a reasonable amount of time should work just fine. For example, I have successfully used RaGOO to order and orient a few human genome assemblies. Tomato genomes (~ 800 Mbp) take about 10 minutes to run. If you would like a test, you can run the following command separately to see roughly how long RaGOO should take to complete:
 
 `$minimap2 -k19 -w19 reference.fasta contigs.fasta`
-
-If that command completes without a problem, then so will RaGOO. Furthermore, RaGOO should take roughly the same amount of time as the above command to complete.
 
 Please note that the above refers specifically to ordering and orienting. Calling structural variants, on the other hand, requires alignment to produce CIGAR strings, which takes longer with Minimap2. Still, this is relatively fast for human genome assemblies.
 
