@@ -17,9 +17,9 @@ RaGOO is a tool to order and orient genome assembly contigs via alignments to a 
 
 # FAQ
 
-- Will RaGOO work with the species that I work with?
-- How closely related does my assembly have to be to the reference genome?
-- Won't this introduce erroneous reference bias into my *de novo* assembly?
+- [Will RaGOO work with the species that I work with?](https://github.com/malonge/RaGOO/wiki#will-ragoo-work-with-the-species-that-i-work-with)
+- [How closely related does my assembly have to be to the reference genome?](https://github.com/malonge/RaGOO/wiki#how-closely-related-does-my-assembly-have-to-be-to-the-reference-genome)
+- [Won't this introduce erroneous reference bias into my *de novo* assembly?](https://github.com/malonge/RaGOO/wiki#wont-this-introduce-erroneous-reference-bias-into-my-de-novo-assembly)
 
 ### Will RaGOO work with the species that I work with?
 
@@ -33,7 +33,7 @@ Please note that the above refers specifically to ordering and orienting. Callin
 
 ### How closely related does my assembly have to be to the reference genome?
 
-RaGOO will run given any pair of fasta files (one draft assembly, one reference assembly), however, it was designed for ordering and orienting contigs from an individual that is closely related (same species) to the provided reference genome. Closely related individuals are more likely to have similar chromosomal structure, which is one of the factors influencing [erroneous reference bias](). RaGOO confidence scores can be helpful in determining if the two assembly genotypes are too divergent for reference-guided scaffolding. They are metrics associated with each of the three stages of scaffolding, namely, assigning contigs to a chromosome, ordering contigs relative to each other along the chromosome, and orienting contigs. Confidence scores can be found in the groupings and orderings files in the [RaGOO output](https://github.com/malonge/RaGOO#output-files). Divergent individuals should have more ambiguous alignments to the reference, and therefore, lower confidence scores. 
+RaGOO will run given any pair of fasta files (one draft assembly, one reference assembly), however, it was designed for ordering and orienting contigs from an individual that is closely related (same species) to the provided reference genome. Closely related individuals are more likely to have similar chromosomal structure, which is one of the factors influencing [erroneous reference bias](https://github.com/malonge/RaGOO/wiki#wont-this-introduce-erroneous-reference-bias-into-my-de-novo-assembly). RaGOO confidence scores can be helpful in determining if the two assembly genotypes are too divergent for reference-guided scaffolding. They are metrics associated with each of the three stages of scaffolding, namely, assigning contigs to a chromosome, ordering contigs relative to each other along the chromosome, and orienting contigs. Confidence scores can be found in the groupings and orderings files in the [RaGOO output](https://github.com/malonge/RaGOO#output-files). Divergent individuals should have more ambiguous alignments to the reference, and therefore, lower confidence scores. 
 
 ### Won't this introduce erroneous reference bias into my *de novo* assembly?
 
