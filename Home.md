@@ -23,7 +23,7 @@ RaGOO is a tool to order and orient genome assembly contigs via alignments to a 
 
 ### Will RaGOO work with large genome assemblies?
 
-Yes, and it should be relatively fast. Any assembly that can be aligned to the provided reference with Minimap2 in a reasonable amount of time should work just fine. For example, I have successfully used RaGOO to order and orient a few human genome assemblies. Tomato genomes (~ 800 Mbp) take about 10 minutes to run. If you would like a test, you can run the following command separately to see roughly how long RaGOO should take to complete:
+Yes, and it should be relatively fast. Any assembly that can be aligned to the provided reference with Minimap2 in a reasonable amount of time should work just fine. For example, I have successfully used RaGOO to order and orient a few human genome assemblies. Tomato genomes (~ 800 Mbp) take about 10 minutes to run using 8 cores. If you would like a test, you can run the following command separately to see roughly how long RaGOO should take to complete:
 
 `$minimap2 -k19 -w19 reference.fasta contigs.fasta`
 
