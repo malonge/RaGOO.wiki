@@ -61,3 +61,6 @@ To clarify, the "total alignment lengths" for -p is with respect to the referenc
 - -c ---- break contigs with a distance between consecutive alignments, with respect to the contig, larger than this (1000000)
 
 Essentially, intrachromosomal chimeras are detected by sorting alignments by reference alignment positions, then calculating the distance between consecutive pairs of alignments with respect to the reference (-d) and the contig (-c). For example, if two alignments are next to each other in sorted order along the reference chromosome, yet they have a distance of 2000001 bp between the, (with respect to the reference), the contig will be broken between those two alignments.
+
+
+[**Back to Wiki Home**](https://github.com/malonge/RaGOO/wiki)
