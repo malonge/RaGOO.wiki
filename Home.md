@@ -7,7 +7,7 @@ Alonge M, Soyk S, Ramakrishnan S, Wang X, Goodwin S, Sedlazeck FJ, Lippman ZB, S
 # Focused Pages
 
 - [Installation and Quick Start](https://github.com/malonge/RaGOO/wiki/Installation-and-Quick-Start)
-- [Breaking Chimeric Contigs]() TODO
+- [Breaking Chimeric Contigs](https://github.com/malonge/RaGOO/wiki/Breaking-Chimeric-Contigs)
 - [Calling Assembly-Based Structual Variants]() TODO
 - [Analyzing Output]() TODO
 
