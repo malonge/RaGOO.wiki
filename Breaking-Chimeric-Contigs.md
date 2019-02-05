@@ -1,5 +1,3 @@
-# Breaking Chimeric Contigs
-
 From the [preprint](https://www.biorxiv.org/content/10.1101/519637v1):
 
 >"RaGOO can identify and correct both interchromosomal and intrachromosomal chimeric
