@@ -1,7 +1,5 @@
 # RaGOO Documentation
 
-Currently Under Construction :)
-
 Alonge M, Soyk S, Ramakrishnan S, Wang X, Goodwin S, Sedlazeck FJ, Lippman ZB, Schatz MC: [Fast and accurate reference-guided scaffolding of draft genomes](https://www.biorxiv.org/content/early/2019/01/13/519637). *bioRxiv* 2019.
 
 # Focused Pages
