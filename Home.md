@@ -8,9 +8,8 @@ Alonge M, Soyk S, Ramakrishnan S, Wang X, Goodwin S, Sedlazeck FJ, Lippman ZB, S
 
 - [Installation and Quick Start](https://github.com/malonge/RaGOO/wiki/Installation-and-Quick-Start)
 - [Breaking Chimeric Contigs](https://github.com/malonge/RaGOO/wiki/Breaking-Chimeric-Contigs)
-- [GFF File Lift-Over]() TODO
+- [GFF File Lift-Over](https://github.com/malonge/RaGOO/wiki/GFF-File-Lift-Over)
 - [Calling Assembly-Based Structual Variants](https://github.com/malonge/RaGOO/wiki/Calling-Structural-Variants)
-- [Analyzing Output]() TODO
 
 # Description
 
