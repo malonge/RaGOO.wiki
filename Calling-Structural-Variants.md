@@ -14,7 +14,7 @@ RaGOO provides whole genome alignments of newly created pseudomolecules against 
 
 That produces the `pm_against_ref.sam` SAM file, which is converted to a delta file (`pm_against_ref.sam.delta`)
 
-This means that one can use these alignments for other downstream tools if desired. For example, one can use the delta file to run Assemblytics themselves with custom parameters. Or one can use the SAM file to call variants with PAF tools.
+This means that one can use these alignments for other downstream tools if desired. For example, one can use the delta file to run Assemblytics themselves with custom parameters. Or one can use the SAM file to call variants with paftools.
 
 ## Calling variants with paftools
 
