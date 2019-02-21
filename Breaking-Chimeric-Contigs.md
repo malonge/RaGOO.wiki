@@ -30,7 +30,7 @@ All of the results from chimera breaking can be found in `./ragoo_output/chimera
 
 If a gff file was provided, there will also be two lifted-over gff files corresponding to the two aforementioned fasta files (`<prefix>.inter.chimera_broken.gff` and `<prefix>.intra.chimera_broken.gff`). Again, no contig will be broken within a gff feature.
 
-Notably, `<prefix>.intra.chimera.broken.fa` is now the new set of contigs which RaGOO will use for ordering and orienting. That means that the final pseudomolecules are an ordering and orienting of these contigs, and all intermediate output refers to these contig headers. Accordingly, `<prefix>.intra.chimera_broken.gff` is the new set of gff features which should be used for downstream lift-over (wiki page coming soon).
+Notably, `<prefix>.intra.chimera.broken.fa` is now the new set of contigs which RaGOO will use for ordering and orienting. That means that the final pseudomolecules are an ordering and orienting of these contigs, and all intermediate output refers to these contig headers. Accordingly, `<prefix>.intra.chimera_broken.gff` is the new set of gff features which should be used for downstream [lift-over](https://github.com/malonge/RaGOO/wiki/GFF-File-Lift-Over).
 
 ## Additional Notes
 
