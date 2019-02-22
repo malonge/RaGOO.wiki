@@ -2,7 +2,7 @@ For your convenience, RaGOO can optionally align pseudomolecules back to the pro
 
 ## Output
 
-The output files for structural variant calling can be found in `ragoo_output/pm_alignments`. The Assemblytics calls are in `assemblytics_out.Assemblytics_structural_variants.bed`. This Assemblytics bed file can be converted to a VCF file using [SURVIVOR](https://github.com/fritzsedlazeck/SURVIVOR), however, the last two columns need to be removed.
+The output files for structural variant calling can be found in `ragoo_output/pm_alignments`. The Assemblytics calls are in `assemblytics_out.Assemblytics_structural_variants.bed`. This Assemblytics bed file can be converted to a VCF file using [SURVIVOR](https://github.com/fritzsedlazeck/SURVIVOR) (convertAssemblytics), however, the last two columns need to be removed.
 
 The last two columns represent the percentage of a variant that overlaps with a gap in either the reference or the query. I recommend first using Pandas or R to filter variants by these two columns. After filtering, one can remove those two columns and convert to VCF. Of course, if one chooses to keep all variants, regardless of their overlap with gaps, one can just remove those two columns.
 
