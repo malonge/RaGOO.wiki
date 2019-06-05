@@ -8,6 +8,7 @@ Alonge M, Soyk S, Ramakrishnan S, Wang X, Goodwin S, Sedlazeck FJ, Lippman ZB, S
 - [Misassembly Correction](https://github.com/malonge/RaGOO/wiki/Misassembly-Correction)
 - [GFF File Lift-Over](https://github.com/malonge/RaGOO/wiki/GFF-File-Lift-Over)
 - [Calling Assembly-Based Structual Variants](https://github.com/malonge/RaGOO/wiki/Calling-Structural-Variants)
+- [Making AGP Files](https://github.com/malonge/RaGOO/wiki/Making-AGP-Files)
 
 # Description
 
